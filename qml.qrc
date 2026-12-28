@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml">
+    <file alias="Main.qml">qml/Main.qml</file>
+    <file alias="FocusButton.qml">qml/FocusButton.qml</file>
+  </qresource>
+</RCC>
