@@ -1,2 +1,8 @@
+/build*/
+/.local-data/
+/measurements/local/
+*.user
+.DS_Store
+notebook.json*
 .env
-/venv
+.env.*
