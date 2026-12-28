@@ -6,3 +6,6 @@
 notebook.json*
 .env
 .env.*
+/docs
+/measurements
+
